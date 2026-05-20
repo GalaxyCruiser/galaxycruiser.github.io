@@ -4,15 +4,30 @@ title: About
 permalink: /about/
 ---
 
-This is the base Jekyll theme. You can find out more info about customizing your Jekyll theme, as well as basic Jekyll usage documentation at [jekyllrb.com](https://jekyllrb.com/)
+<div style="text-align:center; margin-bottom: 32px;">
+  <img src="https://avatars.githubusercontent.com/u/43084510?v=4" alt="GalaxyCruiser" style="width:100px;height:100px;border-radius:50%;border:2px solid #58a6ff;" />
+</div>
 
-You can find the source code for Minima at GitHub:
-[jekyll][jekyll-organization] /
-[minima](https://github.com/jekyll/minima)
+## GalaxyCruiser
 
-You can find the source code for Jekyll at GitHub:
-[jekyll][jekyll-organization] /
-[jekyll](https://github.com/jekyll/jekyll)
+AI/ML developer focused on session-based recommendation systems and graph neural networks.
 
+### Tech Stack
 
-[jekyll-organization]: https://github.com/jekyll
+<span class="tech-tag">Python</span> <span class="tech-tag">PyTorch</span> <span class="tech-tag">TensorFlow</span> <span class="tech-tag">C#</span> <span class="tech-tag">Jekyll</span>
+
+### Research Interests
+
+* Session-based Recommendation (GNN / Self-Attention)
+* Graph Neural Networks
+* Contrastive Learning for Sequential Data
+* Bias-Aware Deep Recommender Systems
+* Large Language Model Agents
+
+### Open Source
+
+I maintain several research-oriented repositories, primarily implementing papers on session-based recommendation. Notable projects include [SR-SAN](https://github.com/GalaxyCruiser/SR-SAN) (Self-Attention Networks) and [SR-GNN](https://github.com/GalaxyCruiser/SR-GNN) (Graph Neural Networks, AAAI 2019).
+
+---
+
+*Built with Jekyll &amp; GitHub Pages.*
